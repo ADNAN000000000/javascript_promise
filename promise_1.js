@@ -25,26 +25,27 @@ new Promise(function (resolve, reject) {
   console.log(user);
 });
 
-const PromiseFour = new Promise(function(resolve, reject){
-    setTimeout(function(){
-        let error = false
-        if(!error){
-            resolve({ userName: "Adnan", password: "123" })
-        } else {
-            reject("Error ji!")
-        }
-    },1000)
-})
+const PromiseFour = new Promise(function (resolve, reject) {
+  setTimeout(function () {
+    let error = false;
+    if (!error) {
+      resolve({ userName: "Adnan", password: "123" });
+    } else {
+      reject("Error ji!");
+    }
+  }, 1000);
+});
 
-PromiseFour.then((user)=>{
-    console.log(user);
-    return user.userName
-    
-}).then((userName)=>{
-    console.log(userName);
-    
-}).catch((error)=>{
-    console.log(error);
-    
+PromiseFour.then((user) => {
+  console.log(user);
+  return user.userName;
 })
-.finally(()=>{console.log("shit don't know what happened");})//jfhd gsbonm
+  .then((userName) => {
+    console.log(userName);
+  })
+  .catch((error) => {
+    console.log(error);
+  })
+  .finally(() => {
+    console.log("shit don't know what happened");
+  });
