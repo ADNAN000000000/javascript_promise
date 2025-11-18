@@ -47,4 +47,4 @@ PromiseFour.then((user)=>{
     console.log(error);
     
 })
-.finally(()=>{console.log("shit don't know what happened");})
+.finally(()=>{console.log("shit don't know what happened");})//jfhd gsbonm
